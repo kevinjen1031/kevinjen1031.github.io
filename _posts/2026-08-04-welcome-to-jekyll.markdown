@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: archive
 title:  "Welcome to Jekyll!"
 date:   2026-08-04 04:21:52 +0000
 categories: jekyll update
