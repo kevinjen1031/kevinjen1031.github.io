@@ -5,13 +5,13 @@
 layout: home
 ---
 
-```ruby
-# Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
-# and associated library.
-platforms :mingw, :x64_mingw, :mswin, :jruby do
-  gem "tzinfo", ">= 1", "< 3"
-  gem "tzinfo-data"
-end
+```c
+int vi_set_watermark(int enable, int tz_offset, int time_format)
+{
+    watermark_enable = !!enable;
+    watermark_time_format = time_format;
+    return 0;
+}
 ```
 
 [bdimg](/bdimg/)
