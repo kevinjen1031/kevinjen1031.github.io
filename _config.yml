@@ -29,7 +29,7 @@ twitter_username: kevinjen1031
 github_username:  kevinjen1031
 
 # Build settings
-theme: jekyll-theme-minimal
+theme: jekyll-theme-hacker
 plugins:
   - jekyll-feed
 
