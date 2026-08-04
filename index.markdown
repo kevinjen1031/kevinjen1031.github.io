@@ -14,4 +14,4 @@ platforms :mingw, :x64_mingw, :mswin, :jruby do
 end
 ```
 
-[bdimg]: /bdimg/
+[bdimg](/bdimg/)
